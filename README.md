@@ -9,13 +9,13 @@ Me dedicando a aprender 📖:
 - Creación de base de datos
 - Linux
 - Patrones de diseño
+- Programación web
 ---
 # 🏁Mis metas son:
 - Conseguir el titulo de mis sueños
 - Creear mi propia pagina web
-- Tener mi propia empresa
 --- 
-#📜Mis certificacones 
+#📜Mis certificaciones 
 - Diseño basico de software
 - Programación básica
 - Soporte informático
